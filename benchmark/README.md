@@ -8,7 +8,7 @@ Does the cache really save calls, how fast is it, and how often is it wrong?
 
 | Decision | Value | Why |
 |---|---|---|
-| Questions | 2,000 from [banking77](https://github.com/PolyAI-LDN/task-specific-datasets), chosen at random, no two alike | Real customers of a bank wrote them. None of these 2,000 was used to choose a limit, and the makers of our two models do not list the collection as training data |
+| Questions | 2,000 from [banking77](https://github.com/PolyAI-LDN/task-specific-datasets) by PolyAI (CC BY 4.0), chosen at random, no two alike | Real customers of a bank wrote them. None of these 2,000 was used to choose a limit, and the makers of our two models do not list the collection as training data |
 | New texts | 65% | The rest of the traffic. Some of them ask in new words what somebody has asked before. How many, nobody has chosen: it is simply how these customers wrote |
 | Word-for-word repeats | 35% | In the logs of two search engines, [30 to 40% of the queries](https://www.microsoft.com/en-us/research/wp-content/uploads/2002/06/infocom02.pdf) were repeats |
 | Second run | 18% repeats | [One company](https://venturebeat.com/orchestration/why-your-llm-bill-is-exploding-and-how-semantic-caching-can-cut-it-by-73) found this share in 100,000 questions to its LLM. It shows how much the result depends on the traffic |

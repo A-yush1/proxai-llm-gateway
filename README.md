@@ -169,7 +169,3 @@ On GitHub, `.github/workflows/tests.yml` runs the same tests after every push.
 - **The injection check knows common attacks in English.** A new kind can pass.
 - **One AI service only.** Its search index lives in one process. For more traffic: several copies, each project always on the same one, or a vector database.
 - **The hosted version is a demo**: no backups, no alarms, no limit on cost or on wrong passwords. Use it with invented data.
-
-## Credits
-
-The questions in `benchmark/questions.csv` and `ai-service/customer_questions.csv` come from [banking77](https://github.com/PolyAI-LDN/task-specific-datasets) by PolyAI ([paper](https://arxiv.org/abs/2003.04807), licence CC BY 4.0). The two models for the semantic cache are [langcache-embed-v3-small](https://huggingface.co/redis/langcache-embed-v3-small) and [langcache-reranker-v2-mnrl](https://huggingface.co/redis/langcache-reranker-v2-mnrl) by Redis (Apache 2.0). The company app finds its sections with [potion-base-8M](https://huggingface.co/minishlab/potion-base-8M) by Minish (MIT). The fonts are [Hanken Grotesk](https://github.com/marcologous/hanken-grotesk) and [Figtree](https://github.com/erikdkennedy/figtree) (SIL Open Font License).
