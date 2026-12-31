@@ -1,0 +1,105 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: proxai-gateway
+  threads:
+    virtual:
+      enabled: true   # an open stream only waits, and a waiting virtual thread costs almost nothing
+  config:
+    import: "optional:file:../.env[.properties]"
+  datasource:
+    url: jdbc:postgresql://localhost:5432/proxai
+    username: proxai
+    password: ${POSTGRES_PASSWORD}
+    hikari:
+      connection-timeout: 3000
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      password: ${REDIS_PASSWORD}
+      connect-timeout: 500ms
+      timeout: 500ms
+  jackson:
+    deserialization:
+      fail-on-unknown-properties: true
+
+# We ask them in this order. "small" and "large" are our own names, so an app does not need to know any provider.
+# Without a setting in .env, all three are played by the fake provider.
+providers:
+  timeout-seconds: 10   # without a new piece of the answer. A long answer may take longer in total.
+  list:
+    - name: OpenAI
+      format: openai
+      url: ${OPENAI_URL:http://localhost:9000/openai}
+      key: ${OPENAI_KEY:fake-key}
+      limit-field: max_completion_tokens
+      models:
+        small: gpt-6-luna
+        large: gpt-6.2-sol
+    - name: Anthropic
+      format: anthropic
+      url: ${ANTHROPIC_URL:http://localhost:9000/anthropic}
+      key: ${ANTHROPIC_KEY:fake-key}
+      models:
+        small: claude-haiku-5-5
+        large: claude-sonnet-5-6
+    - name: DeepSeek
+      format: openai
+      url: ${DEEPSEEK_URL:http://localhost:9000/deepseek}
+      key: ${DEEPSEEK_KEY:fake-key}
+      limit-field: max_tokens
+      models:
+        small: deepseek-flash
+        large: deepseek-v4-pro
+
+# After 5 failures in a row, a provider is not asked for 30 seconds.
+breaker:
+  failures: 5
+  open-seconds: 30
+
+# A login token is valid for a short time only, because we cannot take it back. With the refresh token you get a new one.
+login:
+  secret: ${JWT_SECRET}
+  access-token-lifetime: 15m
+  refresh-token-lifetime: 14d
+
+# For each API key and each person.
+rate-limit:
+  requests: 100
+  window-seconds: 60
+
+# The Python program that hides personal data, blocks attacks and saves answers.
+ai-service:
+  url: ${AI_SERVICE_URL:http://localhost:8000}
+  timeout-seconds: 5
+
+# Longer than the slowest possible request: four calls of the AI service and three providers that do not answer.
+# Otherwise a lock would expire while its owner is still working. Only a very long answer takes more time than this.
+# Then a second equal request asks the provider too, which costs money but does no harm.
+lock:
+  ttl-seconds: 60
+
+# US dollars per million tokens, looked up on 25 December 2026. Names with a dot need the brackets.
+price-list:
+  models:
+    gpt-6-luna:
+      input: 0.10
+      output: 0.50
+    "[gpt-6.2-sol]":
+      input: 2.00
+      output: 10.00
+    claude-haiku-5-5:
+      input: 0.10
+      output: 0.50
+    claude-sonnet-5-6:
+      input: 2.00
+      output: 10.00
+    deepseek-flash:
+      input: 0.15
+      output: 0.60
+    deepseek-v4-pro:
+      input: 0.66
+      output: 1.98

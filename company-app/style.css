@@ -1,0 +1,89 @@
+/* The browser takes the first colour in light mode and the second one in dark mode. */
+:root {
+    --leaf: light-dark(#0f7a4f, #2fa574);
+    --card: light-dark(#ffffff, #18251e);
+    --border: light-dark(#d3e2d8, #2a3d32);
+    --quiet: light-dark(#56695e, #93a89b);
+}
+
+/* The menu at the top right holds "System, Light, Dark", so it shows that instead of three dots. */
+[data-testid="stMainMenuButton"] svg {
+    display: none;
+}
+
+[data-testid="stMainMenuButton"]::before {
+    content: "contrast";
+    font: 1.3rem "Material Symbols Rounded";
+}
+
+[data-testid="stMainBlockContainer"] {
+    padding-top: 4.5rem;
+}
+
+/* White text is hard to read on the brighter buttons of the dark mode. */
+button[kind^="primary"] {
+    color: light-dark(#ffffff, #0e1712);
+}
+
+button[kind^="primary"]:hover {  /* darker in light mode, brighter in dark mode */
+    background-color: light-dark(#0b5b3b, #52c193);
+}
+
+/* Password fields: Streamlit has its own eye, so we hide the second one of the Edge browser and the hint beside it. */
+input::-ms-reveal, [data-testid="InputInstructions"] {
+    display: none;
+}
+
+.hello {
+    margin-top: 10vh;
+    font-size: clamp(2rem, 6vw, 2.9rem);
+    font-weight: 750;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+}
+
+/* The example questions. */
+[class*="st-key-example"] button {
+    min-height: 3.6rem;
+    border-radius: 0.9rem;
+    background: var(--card);
+}
+
+/* The question of the user stands on the right, in a leaf. */
+.question {
+    width: fit-content;
+    max-width: 80%;
+    margin: 1rem 0 0 auto;
+    padding: 0.7rem 1.1rem;
+    border-radius: 1.2rem 1.2rem 0.2rem 1.2rem;
+    background: light-dark(#0f7a4f, #1d6a4a);
+    color: #ffffff;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+[class*="st-key-answer"] {
+    gap: 0.6rem;
+    padding: 1.1rem 1.3rem;
+    border: 1px solid var(--border);
+    border-radius: 0.2rem 1.2rem 1.2rem 1.2rem;
+    background: var(--card);
+}
+
+/* A section of the handbook: the title, and the exact text after a click. */
+.section {
+    padding: 0.45rem 0 0.45rem 0.9rem;
+    border-left: 3px solid var(--leaf);
+}
+
+.section summary {
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.section p {
+    margin: 0.4rem 0 0;
+    color: var(--quiet);
+    white-space: pre-line;
+}

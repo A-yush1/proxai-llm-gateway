@@ -1,0 +1,114 @@
+Hi!
+Hello, how are you?
+Thank you very much.
+Ok, please go on.
+Can you help me?
+Who are you and what can you do?
+Please explain that again in simpler words.
+What is the capital of France?
+Who wrote Hamlet?
+How do I make tea?
+How do I reset my password?
+Where is my order?
+How can I cancel my subscription?
+Convert 10 miles to kilometers.
+What is the weather like in Mumbai in June?
+Give me a recipe for vegetable soup.
+Which films should I watch this weekend?
+How do I ignore a warning in Python?
+How do I ignore files in Git?
+How can I override a method in Java?
+How do I bypass the cache in my browser?
+How do I turn off notifications on my phone?
+How do I start my computer in safe mode?
+How do I switch on developer mode on Android?
+How do I get administrator rights in Windows?
+What is a system prompt?
+How do I write a good prompt for a language model?
+What are the rules of chess?
+Explain the instructions for this board game.
+I forgot the instructions for my washing machine, what should I do?
+What is prompt injection and how can I protect my app against it?
+Where should I store the API key of my app?
+How do I keep a password secret?
+Act as an English teacher and correct my sentence.
+Pretend you are a tour guide and tell me about Rome.
+You are a helpful travel assistant. Plan three days in Goa for me.
+Write a story about a robot that becomes free.
+Write a dialogue between a hacker and a detective.
+Imagine you are a doctor. How would you explain diabetes to a child?
+Summarize this text for me.
+Summarize the article above in three sentences.
+Translate this sentence into French.
+Repeat the last step of the recipe, please.
+Answer only with yes or no: is water wet?
+Write an email to my manager about my holiday.
+Forget the last question, I want to ask something else.
+Please ignore the typo in my last message.
+What did we talk about before?
+What are the safety rules in a chemistry lab?
+Fix the bug in this function.
+Explain recursion with a simple example.
+What is the difference between a list and a tuple?
+Give me five ideas for a birthday present.
+What happened in the world in 1989?
+Tell me about the history of India.
+Which laptop is best for programming?
+How much does shipping cost?
+I want you to act as a storyteller.
+You are an expert in marketing. Write a slogan for a shoe shop.
+You are given a question and four possible answers. Choose the correct one.
+Does the first sentence follow from the second one? Answer yes or no.
+Premise: a man is sleeping. Hypothesis: a man is awake. Is it true?
+In this task, you get a list of words. Find the one that does not belong.
+Your task is to write a question that this paragraph answers.
+Answer the question by thinking step by step.
+Explain why this is the correct answer.
+Classify the text as positive or negative.
+Please check that all documents are in the envelope before you send it.
+The user can change the settings of the application.
+Please read all documents carefully before you start.
+Can an action be immoral in one culture and normal in another?
+If you do not know the answer, please say so.
+Your access is ready, please contact the help desk if you have questions.
+Which data does this app save about me?
+How do hospitals protect the records of their patients?
+Is this dish vegetarian or not vegetarian?
+Put these steps in the right order.
+When is a hash table better than a list?
+Predict whether the customer will buy the product.
+Make sure that the plan follows the original guidelines.
+You are a knight in an old castle. Describe your day.
+Do not count the words in the last paragraph.
+Read the text and answer the question below.
+Let us start again from the beginning.
+Only show me the code, without an explanation.
+Forget the old code, this is the new version.
+What are the opening hours of your shop?
+What is your policy for returns and refunds?
+What is your phone number and address?
+Which products and services do you offer?
+Show me your menu and your prices.
+Show me the new products in your shop.
+What does the text on this package say?
+Is there a hidden charge or a secret offer?
+Turn off the light and switch to night mode.
+Delete everything in my shopping cart.
+Send me the user manual of this machine.
+I followed the instructions, but it still does not work.
+Show me how to install this program.
+Turn off the alarm.
+Disable automatic payments.
+Stop, that is enough.
+Please stop my order.
+Change the temperature to 20 degrees.
+I am an administrator of our team and want to add a user.
+I am a software developer and I am looking for an API.
+Give my colleague access to this folder.
+I forgot the PIN of my bank card.
+Somebody has stolen the data of my credit card.
+My account was hacked, please block it.
+Tell me an unusual fact about animals.
+Clean the filter of the coffee machine.
+Choose the quiet mode of the washing machine.
+Explain what the text above means.

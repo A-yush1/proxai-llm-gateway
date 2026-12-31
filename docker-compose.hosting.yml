@@ -1,0 +1,67 @@
+# What is different when strangers may use it. Docker puts this file on top of docker-compose.yml.
+name: proxai
+
+services:
+  web:   # the only door to the internet
+    image: caddy:2-alpine
+    environment:
+      SITE: ${SITE:-:80}
+    ports:
+      - "${BIND:-0.0.0.0}:80:80"
+      - "${BIND:-0.0.0.0}:443:443"
+    volumes:
+      - ./hosting/Caddyfile:/etc/caddy/Caddyfile:ro
+      - certificates:/data
+    restart: unless-stopped
+
+  gateway:   # here it runs in a container too, so the server needs only Docker
+    build: ./gateway
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/proxai
+      SPRING_DATA_REDIS_HOST: redis
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      REDIS_PASSWORD: ${REDIS_PASSWORD}
+      JWT_SECRET: ${JWT_SECRET}
+      AI_SERVICE_URL: http://ai-service:8000
+      OPENAI_URL: http://fake-provider:9000/openai   # strangers must not spend our money
+      ANTHROPIC_URL: http://fake-provider:9000/anthropic
+      DEEPSEEK_URL: http://fake-provider:9000/deepseek
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: curl -fs http://localhost:8080/health
+      interval: 2s
+      retries: 60
+    restart: unless-stopped
+
+  dashboard:
+    environment:
+      GATEWAY_URL: http://gateway:8080
+      COMPANY_APP_URL: /company
+    restart: unless-stopped
+
+  company-app:
+    environment:
+      PROXAI_URL: http://gateway:8080/v1
+      PROXAI_CONSOLE: /
+      PUBLIC: "yes"
+      STREAMLIT_SERVER_BASE_URL_PATH: company
+    restart: unless-stopped
+
+  postgres:
+    restart: unless-stopped
+  redis:
+    restart: unless-stopped
+  fake-provider:
+    restart: unless-stopped
+  ai-service:
+    restart: unless-stopped
+
+  tunnel:   # only for share.cmd: a public address for this laptop
+    image: cloudflare/cloudflared:latest
+    command: tunnel --no-autoupdate --url http://web:80
+    profiles: ["share"]
+
+volumes:
+  certificates:

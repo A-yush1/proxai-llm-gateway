@@ -1,0 +1,72 @@
+[theme]
+font = "Hanken Grotesk"
+headingFontSizes = ["1.9rem", "1.35rem", "1.1rem"]
+headingFontWeights = [650, 650, 650]
+metricValueFontSize = "1.7rem"
+metricValueFontWeight = 650
+baseRadius = "0.6rem"
+buttonRadius = "0.6rem"
+showSidebarBorder = true
+
+[[theme.fontFaces]]
+family = "Hanken Grotesk"
+url = "app/static/hanken-grotesk.woff2"  # kept here, so the pages look the same without internet
+weight = "100 900"
+
+# The visitor's computer chooses light or dark. The menu at the top right changes it.
+# The chart colours stand in the order of RESULTS in components.py. Streamlit has no pink, so "orange" is our pink.
+[theme.light]
+primaryColor = "#2173d2"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f3f6fa"
+textColor = "#16202e"
+borderColor = "#dfe5ed"
+codeTextColor = "#33507a"
+blueColor = "#257de0"
+redColor = "#dc3c3d"
+greenColor = "#00b894"
+yellowColor = "#fbb315"
+violetColor = "#6a4ce2"
+orangeColor = "#d55181"
+grayColor = "#5d6b7c"
+grayBackgroundColor = "#eef2f7"
+grayTextColor = "#4b5868"
+chartCategoricalColors = ["#d55181", "#6a4ce2", "#00b894", "#257de0", "#fbb315", "#5d6b7c", "#dc3c3d", "#14a3b8"]
+
+[theme.light.sidebar]
+backgroundColor = "#f6f8fb"
+secondaryBackgroundColor = "#e6ecf4"
+
+[theme.dark]
+primaryColor = "#338ced"
+backgroundColor = "#10161f"
+secondaryBackgroundColor = "#1b2431"
+textColor = "#e4eaf2"
+borderColor = "#2a3647"
+codeTextColor = "#9dc8f7"
+blueColor = "#338ced"
+redColor = "#eb6263"
+greenColor = "#00a888"
+yellowColor = "#d28e05"
+violetColor = "#9887ef"
+orangeColor = "#e24d8b"
+grayColor = "#76879d"
+grayBackgroundColor = "#222d3c"
+grayTextColor = "#a9b6c8"
+chartCategoricalColors = ["#e24d8b", "#9887ef", "#00a888", "#338ced", "#d28e05", "#76879d", "#eb6263", "#1aa0b5"]
+
+[theme.dark.sidebar]
+backgroundColor = "#0c1118"
+secondaryBackgroundColor = "#1b2431"
+
+[client]
+showErrorDetails = "none"
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+serverAddress = "localhost"
+
+[server]
+headless = true
+enableStaticServing = true

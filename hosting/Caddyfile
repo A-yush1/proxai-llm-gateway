@@ -1,0 +1,16 @@
+# The only program that the internet can reach. It decides by the path who gets a request.
+# SITE is a name like proxai.example.com. Then Caddy gets a certificate for HTTPS by itself, and renews it.
+{$SITE::80} {
+	handle /v1/* {
+		request_body {
+			max_size 1MB
+		}
+		reverse_proxy gateway:8080
+	}
+	handle /company* {
+		reverse_proxy company-app:8502
+	}
+	handle {
+		reverse_proxy dashboard:8501
+	}
+}

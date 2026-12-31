@@ -1,0 +1,201 @@
+question,other_question,label
+How do I reset my password?,"I forgot my password, how can I change it?",same
+How do I upgrade my plan?,How do I downgrade my plan?,different
+How can I cancel my subscription?,What are the steps to end my subscription?,same
+How do I turn on notifications?,How do I turn off notifications?,different
+Where is my order?,How can I track my package?,same
+How do I reset my password?,How do I reset my router?,different
+How long does delivery take?,When will my order arrive after I place it?,same
+How do I change my password?,How do I change my email address?,different
+What is your refund policy?,Can I get my money back if I don't like the product?,same
+How do I add a team member?,How do I remove a team member?,different
+How do I contact customer support?,How can I reach your support team?,same
+Can I cancel my order?,Can I cancel my subscription?,different
+How do I change my email address?,I want to update the email on my account,same
+How do I delete my account?,How do I create an account?,different
+Do you ship to other countries?,Is international shipping available?,same
+What is the refund policy for digital products?,What is the refund policy for damaged products?,different
+Which payment methods do you accept?,How can I pay for my order?,same
+How long does delivery to India take?,How long does delivery to Germany take?,different
+How do I delete my account?,I want to close my account permanently,same
+What does the basic plan cost?,What does the premium plan cost?,different
+Can I change my delivery address after ordering?,"I entered the wrong shipping address, can I still fix it?",same
+How do I export my data?,How do I import my data?,different
+How do I download my invoice?,Where can I get a bill for my purchase?,same
+How do I enable two-factor authentication?,How do I disable two-factor authentication?,different
+Is there a student discount?,Do students get a lower price?,same
+Can I return a product after 30 days?,Can I return a product after 90 days?,different
+How do I upgrade my plan?,"I want to move to a higher plan, how does that work?",same
+Do you ship to Canada?,Do you ship to Australia?,different
+How do I downgrade my plan?,How can I switch to a cheaper plan?,same
+How do I pay by credit card?,How do I pay by bank transfer?,different
+Why was my payment declined?,"My card was rejected, what is the reason?",same
+Where is my order?,Where is my refund?,different
+How do I turn on two-factor authentication?,How can I enable 2FA?,same
+Why was my payment declined?,Why was my refund declined?,different
+How do I turn off notifications?,I want to stop receiving notifications,same
+How do I update my billing address?,How do I update my shipping address?,different
+Can I return a product without the box?,Do I need the original packaging to send something back?,same
+How do I contact customer support?,How do I contact the sales team?,different
+How do I use a coupon code?,Where do I enter my discount code?,same
+How do I log in?,How do I log out?,different
+What are your opening hours?,When are you open?,same
+What happens when my free trial ends?,How do I start a free trial?,different
+How do I add a team member?,How can I invite someone to my team?,same
+Can I use a coupon twice?,Where do I enter a coupon?,different
+The app crashes when I open it,Your app keeps closing right after it starts,same
+What are your opening hours on Sunday?,What are your opening hours on Monday?,different
+How do I export my data?,Can I download all my data?,same
+My package arrived damaged,My package arrived late,different
+What happens when my free trial ends?,What comes after the trial period is over?,same
+My package arrived damaged,My package has not arrived,different
+How do I change my language settings?,Where can I switch the language of the app?,same
+How do I change my username?,How do I change my profile picture?,different
+Can I pay in installments?,Is it possible to split the payment over several months?,same
+Can I pay in installments?,Can I pay in dollars?,different
+How do I leave a review?,Where can I rate a product I bought?,same
+How do I open the app on Android?,How do I open the app on iPhone?,different
+Do you offer gift cards?,Can I buy a gift card from you?,same
+Is there a student discount?,Is there a discount for large orders?,different
+My package arrived damaged,The product was broken when it came,same
+What sizes do you have?,What colours do you have?,different
+How do I update my credit card?,"I got a new card, how do I change my payment details?",same
+How do I block a user?,How do I unblock a user?,different
+Can I order without an account?,Is guest checkout possible?,same
+How do I leave a review?,How do I delete a review?,different
+How do I find my order number?,Where can I see the number of my order?,same
+How do I find my order number?,How do I find my customer number?,different
+Do you have a mobile app?,Is there an app for my phone?,same
+How many users can I add to the free plan?,How many projects can I create in the free plan?,different
+How do I log out of all devices?,How can I sign out everywhere at once?,same
+What is the warranty on laptops?,What is the price of laptops?,different
+What sizes do you have?,Which sizes are available?,same
+Can I order without an account?,Can I return without a receipt?,different
+How can I become a seller?,"I want to sell my products on your site, how do I start?",same
+When will I receive my order?,When will I receive my refund?,different
+How do I merge two accounts?,"I have two accounts, can they be combined?",same
+How do I subscribe to the newsletter?,How do I unsubscribe from the newsletter?,different
+What is the warranty period?,How long is the guarantee on your products?,same
+Do you offer gift cards?,Do you offer gift wrapping?,different
+Why is my account locked?,"I can't get into my account because it is blocked, why?",same
+How do I report a bug?,How do I report a user?,different
+What is Java?,Can you explain what Java is?,same
+What is Java?,What is JavaScript?,different
+What is machine learning?,Explain machine learning in simple words,same
+What is Java used for?,What is Python used for?,different
+How does photosynthesis work?,Explain the process of photosynthesis,same
+What is the capital of France?,What is the capital of Germany?,different
+What is the capital of France?,Which city is the capital of France?,same
+What is the capital of Australia?,What is the largest city of Australia?,different
+How do I sort a list in Python?,What is the way to order the items of a Python list?,same
+How do I sort a list in Python?,How do I sort a list in Java?,different
+What is a REST API?,Explain REST APIs to me,same
+How do I sort a list in ascending order in Python?,How do I sort a list in descending order in Python?,different
+How do I learn programming?,What is the best way to start learning to code?,same
+What is 15 percent of 200?,What is 15 percent of 300?,different
+What is the difference between TCP and UDP?,How do TCP and UDP differ?,same
+Convert 10 miles to kilometers,Convert 10 kilometers to miles,different
+How do vaccines work?,In what way does a vaccine protect the body?,same
+What is the boiling point of water?,What is the freezing point of water?,different
+What causes inflation?,Why do prices rise in an economy?,same
+Who won the football world cup in 2018?,Who won the football world cup in 2022?,different
+How do I make tea?,What is the recipe for a cup of tea?,same
+How do I read a file in Python?,How do I write a file in Python?,different
+What is a database index?,Explain indexes in databases,same
+What is a process?,What is a thread?,different
+How do I create a branch in Git?,What is the command for a new Git branch?,same
+What is the difference between TCP and UDP?,What is the difference between HTTP and HTTPS?,different
+How far is the moon?,What is the distance from the earth to the moon?,same
+How do I create a branch in Git?,How do I delete a branch in Git?,different
+Who wrote Hamlet?,Who is the author of Hamlet?,same
+What are the advantages of microservices?,What are the disadvantages of microservices?,different
+What is Docker used for?,Why do people use Docker?,same
+What is supervised learning?,What is unsupervised learning?,different
+How do I lose weight?,What can I do to become slimmer?,same
+How do I convert a string to an integer in Java?,How do I convert an integer to a string in Java?,different
+What are the symptoms of diabetes?,How do I notice that I have diabetes?,same
+How do I lose weight?,How do I gain weight?,different
+How do I read a file in Java?,What is the way to load the content of a file in Java?,same
+What is the tallest building in the world?,What is the tallest mountain in the world?,different
+What is cloud computing?,Explain cloud computing,same
+What are the symptoms of diabetes?,What are the causes of diabetes?,different
+How do I write a good resume?,Tips for making a strong CV,same
+How do I start a Docker container?,How do I stop a Docker container?,different
+What is the boiling point of water?,At which temperature does water boil?,same
+What is a primary key?,What is a foreign key?,different
+How do I remove duplicates from a list in Python?,How can I keep only the unique values of a Python list?,same
+Is coffee good for you?,Is tea good for you?,different
+What is recursion?,Explain the concept of recursion,same
+How do I boil an egg?,How do I fry an egg?,different
+How do I improve my English?,What helps to get better at English?,same
+What is the population of India?,What is the population of China?,different
+What is a deadlock?,Explain deadlocks in operating systems,same
+Who wrote Hamlet?,Who played Hamlet?,different
+How do I convert a string to an integer in Java?,Parse a String into an int in Java,same
+How far is the moon?,How far is the sun?,different
+What is the tallest mountain in the world?,Which mountain is the highest on earth?,same
+What is RAM?,What is ROM?,different
+How do solar panels produce electricity?,How does a solar panel generate power?,same
+How do I merge two lists in Python?,How do I split a list in Python?,different
+What is normalization in databases?,Explain database normalization,same
+What is the speed of light?,What is the speed of sound?,different
+How do I stop a running Docker container?,Which command stops a Docker container?,same
+How do I install Python on Windows?,How do I install Python on Linux?,different
+What is an operating system?,Explain what an operating system does,same
+What is HTTP status 404?,What is HTTP status 403?,different
+How do I prepare for a job interview?,What should I do to get ready for an interview?,same
+Explain binary search,Explain linear search,different
+What is the meaning of HTTP status 404?,What does error 404 mean?,same
+What is a stack?,What is a queue?,different
+How do I center a div in CSS?,What is the way to put a div in the middle with CSS?,same
+How do I increase my blood pressure?,How do I lower my blood pressure?,different
+Why is the sky blue?,What makes the sky look blue?,same
+What is an inner join in SQL?,What is an outer join in SQL?,different
+How do I boil an egg?,What is the right way to cook a boiled egg?,same
+What is encryption?,What is hashing?,different
+What is a hash map?,Explain how a hash map works,same
+Write a poem about the sea,Write a poem about the mountains,different
+How many continents are there?,What is the number of continents on earth?,same
+Translate good morning to French,Translate good morning to Spanish,different
+What is object-oriented programming?,Explain OOP,same
+Translate hello to French,Translate goodbye to French,different
+How do I undo the last commit in Git?,I want to revert my most recent Git commit,same
+Summarize the first world war,Summarize the second world war,different
+What does a CPU do?,What is the job of the processor in a computer?,same
+What is the largest planet?,What is the smallest planet?,different
+How do I connect to a PostgreSQL database in Python?,Python code to open a connection to Postgres,same
+How do I undo the last commit in Git?,How do I push the last commit in Git?,different
+What are the benefits of yoga?,Why is yoga good for you?,same
+What does this error mean: null pointer exception?,What does this error mean: index out of bounds?,different
+How does a car engine work?,Explain the way a car engine runs,same
+How do I train for a marathon?,How do I train a neural network?,different
+How do I start a small business?,What are the first steps to open a small company?,same
+What is the best time to visit Japan?,What is the best food to eat in Japan?,different
+What is overfitting?,Explain overfitting in machine learning,same
+Why is the sky blue?,Why is the sea salty?,different
+How do I take a screenshot on Windows?,What is the way to capture the screen in Windows?,same
+What is overfitting?,What is underfitting?,different
+What is the difference between a list and a tuple in Python?,Python list vs tuple,same
+How do I grow tomatoes at home?,How do I store tomatoes at home?,different
+How do I save money every month?,Tips for putting some money aside each month,same
+What is a compiler?,What is an interpreter?,different
+How do I grow tomatoes at home?,What do I need to plant tomatoes in my garden?,same
+How many days are in a leap year?,How many weeks are in a year?,different
+What is the speed of light?,How fast does light travel?,same
+How do I tie a tie?,How do I tie a shoe?,different
+What is a foreign key?,Explain foreign keys in SQL,same
+What is the meaning of life?,What is the meaning of the word life insurance?,different
+How do I fall asleep faster?,What helps to get to sleep quickly?,same
+Should I invest in stocks?,Should I invest in gold?,different
+What is multithreading?,Explain threads that run at the same time in a program,same
+What is the time in London?,What is the weather in London?,different
+How do I check my Python version?,Which command shows the installed version of Python?,same
+How do I stop smoking?,How do I stop a running process?,different
+What does an electron do?,What is the role of electrons in an atom?,same
+Can dogs eat chocolate?,Can dogs eat apples?,different
+How can I speed up a slow SQL query?,"My SQL query takes too long, how do I make it faster?",same
+Is it safe to take ibuprofen with alcohol?,Is it safe to take ibuprofen with food?,different
+What is an API key?,Explain what API keys are for,same
+Give me 3 ideas for a birthday party,Give me 10 ideas for a birthday party,different
+How do I tie a tie?,Show me the steps to knot a necktie,same
+What is the past tense of go?,What is the past tense of come?,different

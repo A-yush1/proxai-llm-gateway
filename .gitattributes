@@ -1,0 +1,5 @@
+# The same line endings for everybody. A shell script with the ones of Windows does not run on Linux.
+* text=auto
+*.sh text eol=lf
+mvnw text eol=lf
+*.cmd text eol=crlf

@@ -1,0 +1,39 @@
+[theme]
+font = "Figtree"
+headingFontSizes = ["1.9rem", "1.35rem", "1.15rem"]
+headingFontWeights = [700, 700, 650]
+baseRadius = "0.9rem"
+buttonRadius = "full"
+
+[[theme.fontFaces]]
+family = "Figtree"
+url = "app/static/figtree.woff2"
+weight = "300 900"
+
+[theme.light]
+primaryColor = "#0f7a4f"
+backgroundColor = "#f3f8f4"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#16251d"
+borderColor = "#d3e2d8"
+linkColor = "#0f7a4f"
+
+[theme.dark]
+primaryColor = "#2fa574"
+backgroundColor = "#0e1712"
+secondaryBackgroundColor = "#18251e"
+textColor = "#e3ede6"
+borderColor = "#2a3d32"
+linkColor = "#4cc08d"
+
+[client]
+showErrorDetails = "none"
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+serverAddress = "localhost"
+
+[server]
+headless = true
+enableStaticServing = true
